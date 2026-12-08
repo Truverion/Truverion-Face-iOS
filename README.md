@@ -2,6 +2,8 @@
 
 Face registration from the camera or photo library, on-device face matching with live liveness scoring, and local management of registered profiles. The app bundle identifier is `tech.truverion.face.ios`.
 
+[Download the Truverion Face iOS SDK](https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing)
+
 ## Run on an iPhone
 
 1. Put the iOS `facesdk.framework` beside `TruverionFace.xcodeproj`. The project already links and embeds it. The bridging header supports the common framework header names. If your SDK came with a different `FaceDemo-Bridging-Header.h`, copy the vendor header over the included file.
