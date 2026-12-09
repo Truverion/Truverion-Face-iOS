@@ -7,9 +7,13 @@
 
 Use Face Verify to register a face, match a live capture against an enrolled profile, and review the live liveness score and match details.
 
-[![Download the Truverion SDK](https://img.shields.io/static/v1?label=&message=Download%20SDK&color=126C59&logo=apple&style=flat-square&logoColor=white&labelColor=233A35)](https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing) [![GitBook sample guide](https://img.shields.io/static/v1?label=&message=GitBook%20sample%20guide&color=233A35&logo=gitbook&style=flat-square&logoColor=white&labelColor=233A35)](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application)
+<p>
+  <a href="https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing"><img src="https://img.shields.io/static/v1?label=&amp;message=Download%20SDK&amp;color=22564B&amp;logo=apple&amp;style=for-the-badge&amp;logoColor=white&amp;labelColor=22564B" alt="Download the Truverion SDK"></a>
+  &nbsp;&nbsp;
+  <a href="https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application"><img src="https://img.shields.io/static/v1?label=&amp;message=GitBook%20sample%20guide&amp;color=22564B&amp;logo=gitbook&amp;style=for-the-badge&amp;logoColor=white&amp;labelColor=22564B" alt="GitBook sample guide"></a>
+</p>
 
-[Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Contact & Support](#contact--support)
+[Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
 
 ## Features
 
@@ -73,10 +77,24 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 
 ## Contact & Support
 
-For SDK integration, demo access, or licensing, see the [GitBook support guide](https://docs.truverion.tech/resources-and-support/contact-and-support) or contact Truverion directly.
+For SDK access, licensing, or integration help, contact Truverion through any of these channels.
 
-[![Email contact@truverion.tech](https://img.shields.io/static/v1?label=Email&message=contact%40truverion.tech&color=126C59&logo=maildotru&style=flat-square&logoColor=white&labelColor=233A35)](mailto:contact@truverion.tech) [![Telegram @truverion](https://img.shields.io/static/v1?label=Telegram&message=%40truverion&color=167DA5&logo=telegram&style=flat-square&logoColor=white&labelColor=233A35)](https://t.me/truverion) [![WhatsApp +1 (706) 254-1372](https://img.shields.io/static/v1?label=WhatsApp&message=%2B1%20(706)%20254-1372&color=167649&logo=whatsapp&style=flat-square&logoColor=white&labelColor=233A35)](https://wa.me/17062541372)
+| Channel | Contact |
+| --- | --- |
+| <a href="mailto:contact@truverion.tech"><img src="https://img.shields.io/static/v1?label=&amp;message=Email&amp;color=22564B&amp;logo=maildotru&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Email"></a> | [contact@truverion.tech](mailto:contact@truverion.tech) |
+| <a href="https://t.me/truverion"><img src="https://img.shields.io/static/v1?label=&amp;message=Telegram&amp;color=22564B&amp;logo=telegram&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Telegram"></a> | [@truverion](https://t.me/truverion) |
+| <a href="https://wa.me/17062541372"><img src="https://img.shields.io/static/v1?label=&amp;message=WhatsApp&amp;color=22564B&amp;logo=whatsapp&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="WhatsApp"></a> | [+1 (706) 254-1372](https://wa.me/17062541372) |
 
-**Website & social links**
+See the [GitBook support guide](https://docs.truverion.tech/resources-and-support/contact-and-support) for what to include when requesting a license or reporting an issue.
 
-[![Truverion website](https://img.shields.io/static/v1?label=&message=Website&color=126C59&logo=googlechrome&style=flat-square&logoColor=white&labelColor=233A35)](https://truverion.tech) [![Truverion on LinkedIn](https://img.shields.io/static/v1?label=&message=LinkedIn&color=0A66C2&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00IDhoNHYxM0g0ek0xMCA4aDR2MmMxLTIgNy00IDcgNHY3aC00di03YzAtMy0zLTMtMyAwdjdoLTR6Ii8%2BPGNpcmNsZSBmaWxsPSJ3aGl0ZSIgY3g9IjYiIGN5PSI0IiByPSIyIi8%2BPC9zdmc%2B&style=flat-square&logoColor=white&labelColor=233A35)](https://www.linkedin.com/company/truverion) [![Truverion on Facebook](https://img.shields.io/static/v1?label=&message=Facebook&color=0866FF&logo=facebook&style=flat-square&logoColor=white&labelColor=233A35)](https://www.facebook.com/share/1FbpXN8z6x/) [![Truverion on X](https://img.shields.io/static/v1?label=&message=X&color=24292F&logo=x&style=flat-square&logoColor=white&labelColor=233A35)](https://x.com/Truverion)
+### Website and social channels
+
+<p>
+  <a href="https://truverion.tech"><img src="https://img.shields.io/static/v1?label=&amp;message=Website&amp;color=22564B&amp;logo=googlechrome&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Truverion website"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/truverion"><img src="https://img.shields.io/static/v1?label=&amp;message=LinkedIn&amp;color=22564B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00IDhoNHYxM0g0ek0xMCA4aDR2MmMxLTIgNy00IDcgNHY3aC00di03YzAtMy0zLTMtMyAwdjdoLTR6Ii8%2BPGNpcmNsZSBmaWxsPSJ3aGl0ZSIgY3g9IjYiIGN5PSI0IiByPSIyIi8%2BPC9zdmc%2B&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Truverion on LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="https://img.shields.io/static/v1?label=&amp;message=Facebook&amp;color=22564B&amp;logo=facebook&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Truverion on Facebook"></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/Truverion"><img src="https://img.shields.io/static/v1?label=&amp;message=X&amp;color=22564B&amp;logo=x&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Truverion on X"></a>
+</p>
