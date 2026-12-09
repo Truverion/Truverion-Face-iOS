@@ -77,17 +77,24 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 
 ## Contact & Support
 
-**Need help with SDK access, licensing, or integration?**  
-Email Truverion with the demo name, platform, and a brief description of what you’re trying to do.
+For SDK access, licensing, or integration help, contact Truverion directly.
 
-### Get in touch
+<p>
+  <img src="assets/contact/email.svg" width="17" height="17" alt="">&nbsp; <a href="mailto:contact@truverion.tech">contact@truverion.tech</a>&nbsp; <sub>Email</sub><br>
+  <img src="assets/contact/telegram.svg" width="17" height="17" alt="">&nbsp; <a href="https://t.me/truverion">@truverion</a>&nbsp; <sub>Telegram</sub><br>
+  <img src="assets/contact/whatsapp.svg" width="17" height="17" alt="">&nbsp; <a href="https://wa.me/17062541372">+1 (706) 254-1372</a>&nbsp; <sub>WhatsApp</sub>
+</p>
 
-- **✉️ Email** · [contact@truverion.tech](mailto:contact@truverion.tech)
-- **➤ Telegram** · [@truverion](https://t.me/truverion)
-- **💬 WhatsApp** · [+1 (706) 254-1372](https://wa.me/17062541372)
-
-[See what to include in a support request →](https://docs.truverion.tech/resources-and-support/contact-and-support)
+[Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
 
 ### Follow Truverion
 
-[🌐 Website](https://truverion.tech) &ensp;·&ensp; [💼 LinkedIn](https://www.linkedin.com/company/truverion) &ensp;·&ensp; [ⓕ Facebook](https://www.facebook.com/share/1FbpXN8z6x/) &ensp;·&ensp; [𝕏 X](https://x.com/Truverion)
+<p>
+  <img src="assets/contact/website.svg" width="17" height="17" alt="">&nbsp; <a href="https://truverion.tech">Website</a>
+  &emsp;
+  <img src="assets/contact/linkedin.svg" width="17" height="17" alt="">&nbsp; <a href="https://www.linkedin.com/company/truverion">LinkedIn</a>
+  &emsp;
+  <img src="assets/contact/facebook.svg" width="17" height="17" alt="">&nbsp; <a href="https://www.facebook.com/share/1FbpXN8z6x/">Facebook</a>
+  &emsp;
+  <img src="assets/contact/x.svg" width="17" height="17" alt="">&nbsp; <a href="https://x.com/Truverion">X</a>
+</p>
