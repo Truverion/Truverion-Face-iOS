@@ -1,10 +1,21 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/truverion-logo-dark.svg">
+  <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
+</picture>
+
 # Face Recognition and Liveness for iOS
 
 Use Face Verify to register a face, match a live capture against an enrolled profile, and review the live liveness score and match details.
 
-[Download the Truverion Face iOS SDK](https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing) · [GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application)
+[![Download the Truverion SDK](https://img.shields.io/static/v1?label=&message=Download%20SDK&color=126C59&logo=apple&style=flat-square&logoColor=white&labelColor=233A35)](https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing) [![GitBook sample guide](https://img.shields.io/static/v1?label=&message=GitBook%20sample%20guide&color=233A35&logo=gitbook&style=flat-square&logoColor=white&labelColor=233A35)](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application)
 
 [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Contact & Support](#contact--support)
+
+## Features
+
+- Register faces on the iPhone.
+- Review live liveness scores and face matches.
+- Manage registered profiles on the device.
 
 ## Requirements
 
@@ -62,19 +73,10 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 
 ## Contact & Support
 
-Contact Truverion for SDK integration, demo access, licensing, or technical support. See the [GitBook support guide](https://docs.truverion.tech/resources-and-support/contact-and-support) for what to include in your request.
+For SDK integration, demo access, or licensing, see the [GitBook support guide](https://docs.truverion.tech/resources-and-support/contact-and-support) or contact Truverion directly.
 
-| Channel | Contact |
-| --- | --- |
-| ✉️ Email | [contact@truverion.tech](mailto:contact@truverion.tech) |
-| ✈️ Telegram | [@truverion](https://t.me/truverion) |
-| 💬 WhatsApp | [+1 (706) 254-1372](https://wa.me/17062541372) |
+[![Email contact@truverion.tech](https://img.shields.io/static/v1?label=Email&message=contact%40truverion.tech&color=126C59&logo=maildotru&style=flat-square&logoColor=white&labelColor=233A35)](mailto:contact@truverion.tech) [![Telegram @truverion](https://img.shields.io/static/v1?label=Telegram&message=%40truverion&color=167DA5&logo=telegram&style=flat-square&logoColor=white&labelColor=233A35)](https://t.me/truverion) [![WhatsApp +1 (706) 254-1372](https://img.shields.io/static/v1?label=WhatsApp&message=%2B1%20(706)%20254-1372&color=167649&logo=whatsapp&style=flat-square&logoColor=white&labelColor=233A35)](https://wa.me/17062541372)
 
-### Website & social links
+**Website & social links**
 
-| Channel | Link |
-| --- | --- |
-| 🌐 Website | [truverion.tech](https://truverion.tech) |
-| 💼 LinkedIn | [Truverion](https://www.linkedin.com/company/truverion) |
-| ⓕ Facebook | [Truverion](https://www.facebook.com/share/1FbpXN8z6x/) |
-| 𝕏 X | [@Truverion](https://x.com/Truverion) |
+[![Truverion website](https://img.shields.io/static/v1?label=&message=Website&color=126C59&logo=googlechrome&style=flat-square&logoColor=white&labelColor=233A35)](https://truverion.tech) [![Truverion on LinkedIn](https://img.shields.io/static/v1?label=&message=LinkedIn&color=0A66C2&logo=linkedin&style=flat-square&logoColor=white&labelColor=233A35)](https://www.linkedin.com/company/truverion) [![Truverion on Facebook](https://img.shields.io/static/v1?label=&message=Facebook&color=0866FF&logo=facebook&style=flat-square&logoColor=white&labelColor=233A35)](https://www.facebook.com/share/1FbpXN8z6x/) [![Truverion on X](https://img.shields.io/static/v1?label=&message=X&color=24292F&logo=x&style=flat-square&logoColor=white&labelColor=233A35)](https://x.com/Truverion)
