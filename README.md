@@ -1,29 +1,48 @@
-# Truverion Face for iOS
+# Face Recognition and Liveness for iOS
 
-Face Verify registers faces from the camera or photo library, matches live captures against profiles stored on the iPhone, and shows liveness and match details.
+Use Face Verify to register a face, match a live capture against an enrolled profile, and review the live liveness score and match details.
 
-[Download the Truverion Face iOS SDK](https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech) · [Contact & Support](#contact--support)
+[Download the Truverion Face iOS SDK](https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing) · [GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application)
+
+[Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Contact & Support](#contact--support)
 
 ## Requirements
 
-- A Mac with Xcode and an Apple development team for device signing.
-- A physical iPhone with Developer Mode enabled. The app target is set to iOS 13.0 in Xcode.
-- The matching SDK and a license for `tech.truverion.face.ios`.
+| Item | Required for this sample |
+| --- | --- |
+| Build tools | Xcode and an Apple development team for device signing |
+| Test device | Physical iPhone with Developer Mode enabled. The Xcode app target is set to iOS 13.0. |
+| Bundle ID | `tech.truverion.face.ios` |
+| SDK and license | Use the SDK package for this sample and a license issued for the ID above. |
 
-## Run on an iPhone
+## Setup
+
+### Get the source
+
+```bash
+git clone https://github.com/Truverion/Truverion-Face-iOS.git
+cd Truverion-Face-iOS
+```
+
+### Install the SDK and run in Xcode
 
 1. Download the SDK. Place `facesdk.framework` beside `TruverionFace.xcodeproj`.
 2. Create `license.txt` beside the Xcode project and add a license issued for `tech.truverion.face.ios`.
 3. Open `TruverionFace.xcodeproj`. In the **FaceDemo** app target, choose your development team under **Signing & Capabilities** and enable automatic signing.
 4. Select your connected iPhone, run with **⌘R**, and allow camera access when prompted.
 
-## Try the demo
+## Sample application
 
-1. When the home screen shows **SDK ready**, tap **Open Camera** or **Choose a Photo** to register a face.
-2. Open **Liveness + Recognition** and review the live liveness score.
-3. Tap **Match details** to compare the live capture with the registered face. Open **Registered Faces** to manage local profiles.
+Launch the app and wait for **SDK ready** before starting the workflow.
 
-## Sample application walkthrough
+| Workflow | Start here | What to look for |
+| --- | --- | --- |
+| Register a face | **Open Camera** or **Choose a Photo** | Save a reference face on the iPhone. |
+| Check liveness and match | **Liveness + Recognition** | Review the live liveness score while the app checks for a match. |
+| Review a match | **Match details** | Compare the live capture with the registered face. |
+| Manage profiles | **Registered Faces** | Review or manage the faces stored on the device. |
+
+### Walkthrough
 
 ![Home, face registration, live matching, match results, a failed liveness check, and registered faces](docs/Truverion-Face-iOS-Branded-Walkthrough.webp)
 
@@ -34,6 +53,12 @@ Face Verify registers faces from the camera or photo library, matches live captu
 | Xcode cannot find an SDK framework | Verify the framework names and location beside `TruverionFace.xcodeproj`. |
 | Xcode cannot sign or install the app | Check the selected development team, device connection, and Developer Mode. |
 | SDK activation fails | Check the license file location and confirm the license was issued for `tech.truverion.face.ios`. |
+
+## Next steps
+
+- [Read the GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application) for the platform walkthrough.
+- [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
+- Explore the companion demo in [Face for Android](https://github.com/Truverion/Truverion-Face-Android-Demo).
 
 ## Contact & Support
 
