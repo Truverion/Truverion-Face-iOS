@@ -77,24 +77,26 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 
 ## Contact & Support
 
-For SDK access, licensing, or integration help, contact Truverion directly.
+### Visit [Truverion](https://truverion.tech)
 
 <p>
-  <img src="assets/contact/email.svg" width="17" height="17" alt="">&nbsp; <a href="mailto:contact@truverion.tech">contact@truverion.tech</a>&nbsp; <sub>Email</sub><br>
-  <img src="assets/contact/telegram.svg" width="17" height="17" alt="">&nbsp; <a href="https://t.me/truverion">@truverion</a>&nbsp; <sub>Telegram</sub><br>
-  <img src="assets/contact/whatsapp.svg" width="17" height="17" alt="">&nbsp; <a href="https://wa.me/17062541372">+1 (706) 254-1372</a>&nbsp; <sub>WhatsApp</sub>
+  <a href="https://www.linkedin.com/company/truverion"><img src="assets/contact/linkedin-circle.svg" width="34" height="34" alt="Truverion on LinkedIn"></a>
+  &emsp;
+  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="assets/contact/facebook-circle.svg" width="34" height="34" alt="Truverion on Facebook"></a>
+  &emsp;
+  <a href="https://x.com/Truverion"><img src="assets/contact/x-circle.svg" width="34" height="34" alt="Truverion on X"></a>
+</p>
+
+### Contact us
+
+Talk to Truverion about SDK access, licensing, or integration.
+
+<p>
+  <a href="mailto:contact@truverion.tech"><img src="https://img.shields.io/static/v1?label=Email&amp;message=contact%40truverion.tech&amp;logo=maildotru&amp;style=flat&amp;color=126C59&amp;labelColor=243B35&amp;logoColor=white" alt="Email contact@truverion.tech" height="22"></a>
+  &ensp;
+  <a href="https://wa.me/17062541372"><img src="https://img.shields.io/static/v1?label=WhatsApp&amp;message=%2B1%20%28706%29%20254-1372&amp;logo=whatsapp&amp;style=flat&amp;color=126C59&amp;labelColor=243B35&amp;logoColor=white" alt="WhatsApp +1 (706) 254-1372" height="22"></a>
+  &ensp;
+  <a href="https://t.me/truverion"><img src="https://img.shields.io/static/v1?label=Telegram&amp;message=%40truverion&amp;logo=telegram&amp;style=flat&amp;color=126C59&amp;labelColor=243B35&amp;logoColor=white" alt="Telegram @truverion" height="22"></a>
 </p>
 
 [Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
-
-### Follow Truverion
-
-<p>
-  <img src="assets/contact/website.svg" width="17" height="17" alt="">&nbsp; <a href="https://truverion.tech">Website</a>
-  &emsp;
-  <img src="assets/contact/linkedin.svg" width="17" height="17" alt="">&nbsp; <a href="https://www.linkedin.com/company/truverion">LinkedIn</a>
-  &emsp;
-  <img src="assets/contact/facebook.svg" width="17" height="17" alt="">&nbsp; <a href="https://www.facebook.com/share/1FbpXN8z6x/">Facebook</a>
-  &emsp;
-  <img src="assets/contact/x.svg" width="17" height="17" alt="">&nbsp; <a href="https://x.com/Truverion">X</a>
-</p>
