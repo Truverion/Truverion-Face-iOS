@@ -2,7 +2,7 @@
 
 Face Verify registers faces from the camera or photo library, matches live captures against profiles stored on the iPhone, and shows liveness and match details.
 
-[Download the Truverion Face iOS SDK](https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech)
+[Download the Truverion Face iOS SDK](https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech) · [Contact & Support](#contact--support)
 
 ## Requirements
 
@@ -34,3 +34,22 @@ Face Verify registers faces from the camera or photo library, matches live captu
 | Xcode cannot find an SDK framework | Verify the framework names and location beside `TruverionFace.xcodeproj`. |
 | Xcode cannot sign or install the app | Check the selected development team, device connection, and Developer Mode. |
 | SDK activation fails | Check the license file location and confirm the license was issued for `tech.truverion.face.ios`. |
+
+## Contact & Support
+
+Contact Truverion for SDK integration, demo access, licensing, or technical support. See the [GitBook support guide](https://docs.truverion.tech/resources-and-support/contact-and-support) for what to include in your request.
+
+| Channel | Contact |
+| --- | --- |
+| ✉️ Email | [contact@truverion.tech](mailto:contact@truverion.tech) |
+| ✈️ Telegram | [@truverion](https://t.me/truverion) |
+| 💬 WhatsApp | [+1 (706) 254-1372](https://wa.me/17062541372) |
+
+### Website & social links
+
+| Channel | Link |
+| --- | --- |
+| 🌐 Website | [truverion.tech](https://truverion.tech) |
+| 💼 LinkedIn | [Truverion](https://www.linkedin.com/company/truverion) |
+| ⓕ Facebook | [Truverion](https://www.facebook.com/share/1FbpXN8z6x/) |
+| 𝕏 X | [@Truverion](https://x.com/Truverion) |
