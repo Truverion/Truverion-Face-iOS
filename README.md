@@ -77,24 +77,28 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 
 ## Contact & Support
 
-<p align="center"><strong>Talk to Truverion</strong><br>SDK access, licensing, and integration support.</p>
+![Truverion SDK Support — SDK access, licensing, and integration](assets/contact/support-banner.svg)
 
 <p align="center">
-  <a href="mailto:contact@truverion.tech"><img src="assets/contact/email-button.svg" width="218" height="54" alt="Email: contact@truverion.tech"></a>
-  &ensp;
-  <a href="https://wa.me/17062541372"><img src="assets/contact/whatsapp-button.svg" width="214" height="54" alt="WhatsApp: +1 (706) 254-1372"></a>
-  &ensp;
-  <a href="https://t.me/truverion"><img src="assets/contact/telegram-button.svg" width="170" height="54" alt="Telegram: @truverion"></a>
+  <a href="mailto:contact@truverion.tech"><img src="assets/contact/email-support.svg" width="182" height="44" alt="Email Support"></a>
+  <br>
+  <a href="mailto:contact@truverion.tech">contact@truverion.tech</a>
 </p>
 
-<p align="center"><a href="https://docs.truverion.tech/resources-and-support/contact-and-support">Support request guide →</a></p>
+<p align="center">
+  <a href="https://wa.me/17062541372"><img src="assets/contact/whatsapp.svg" width="17" height="17" alt=""> WhatsApp +1 (706) 254-1372</a>
+  &ensp;·&ensp;
+  <a href="https://t.me/truverion"><img src="assets/contact/telegram.svg" width="17" height="17" alt=""> Telegram @truverion</a>
+  &ensp;·&ensp;
+  <a href="https://docs.truverion.tech/resources-and-support/contact-and-support">Support request guide</a>
+</p>
 
 <p align="center">
-  <a href="https://truverion.tech"><img src="assets/contact/website-circle.svg" width="34" height="34" alt="Truverion website"></a>
+  <a href="https://truverion.tech"><img src="assets/contact/website-circle.svg" width="30" height="30" alt="Truverion website"></a>
   &ensp;
-  <a href="https://www.linkedin.com/company/truverion"><img src="assets/contact/linkedin-circle.svg" width="34" height="34" alt="Truverion on LinkedIn"></a>
+  <a href="https://www.linkedin.com/company/truverion"><img src="assets/contact/linkedin-circle.svg" width="30" height="30" alt="Truverion on LinkedIn"></a>
   &ensp;
-  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="assets/contact/facebook-circle.svg" width="34" height="34" alt="Truverion on Facebook"></a>
+  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="assets/contact/facebook-circle.svg" width="30" height="30" alt="Truverion on Facebook"></a>
   &ensp;
-  <a href="https://x.com/Truverion"><img src="assets/contact/x-circle.svg" width="34" height="34" alt="Truverion on X"></a>
+  <a href="https://x.com/Truverion"><img src="assets/contact/x-circle.svg" width="30" height="30" alt="Truverion on X"></a>
 </p>
