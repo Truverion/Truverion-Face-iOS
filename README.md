@@ -77,24 +77,17 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 
 ## Contact & Support
 
-For SDK access, licensing, or integration help, contact Truverion through any of these channels.
+**Need help with SDK access, licensing, or integration?**  
+Email Truverion with the demo name, platform, and a brief description of what you’re trying to do.
 
-| Channel | Contact |
-| --- | --- |
-| <a href="mailto:contact@truverion.tech"><img src="https://img.shields.io/static/v1?label=&amp;message=Email&amp;color=22564B&amp;logo=maildotru&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Email"></a> | [contact@truverion.tech](mailto:contact@truverion.tech) |
-| <a href="https://t.me/truverion"><img src="https://img.shields.io/static/v1?label=&amp;message=Telegram&amp;color=22564B&amp;logo=telegram&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Telegram"></a> | [@truverion](https://t.me/truverion) |
-| <a href="https://wa.me/17062541372"><img src="https://img.shields.io/static/v1?label=&amp;message=WhatsApp&amp;color=22564B&amp;logo=whatsapp&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="WhatsApp"></a> | [+1 (706) 254-1372](https://wa.me/17062541372) |
+### Get in touch
 
-See the [GitBook support guide](https://docs.truverion.tech/resources-and-support/contact-and-support) for what to include when requesting a license or reporting an issue.
+- **✉️ Email** · [contact@truverion.tech](mailto:contact@truverion.tech)
+- **➤ Telegram** · [@truverion](https://t.me/truverion)
+- **💬 WhatsApp** · [+1 (706) 254-1372](https://wa.me/17062541372)
 
-### Website and social channels
+[See what to include in a support request →](https://docs.truverion.tech/resources-and-support/contact-and-support)
 
-<p>
-  <a href="https://truverion.tech"><img src="https://img.shields.io/static/v1?label=&amp;message=Website&amp;color=22564B&amp;logo=googlechrome&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Truverion website"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/company/truverion"><img src="https://img.shields.io/static/v1?label=&amp;message=LinkedIn&amp;color=22564B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00IDhoNHYxM0g0ek0xMCA4aDR2MmMxLTIgNy00IDcgNHY3aC00di03YzAtMy0zLTMtMyAwdjdoLTR6Ii8%2BPGNpcmNsZSBmaWxsPSJ3aGl0ZSIgY3g9IjYiIGN5PSI0IiByPSIyIi8%2BPC9zdmc%2B&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Truverion on LinkedIn"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="https://img.shields.io/static/v1?label=&amp;message=Facebook&amp;color=22564B&amp;logo=facebook&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Truverion on Facebook"></a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/Truverion"><img src="https://img.shields.io/static/v1?label=&amp;message=X&amp;color=22564B&amp;logo=x&amp;style=flat&amp;logoColor=white&amp;labelColor=22564B" alt="Truverion on X"></a>
-</p>
+### Follow Truverion
+
+[🌐 Website](https://truverion.tech) &ensp;·&ensp; [💼 LinkedIn](https://www.linkedin.com/company/truverion) &ensp;·&ensp; [ⓕ Facebook](https://www.facebook.com/share/1FbpXN8z6x/) &ensp;·&ensp; [𝕏 X](https://x.com/Truverion)
