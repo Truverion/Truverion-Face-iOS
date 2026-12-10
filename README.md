@@ -8,9 +8,9 @@
 Use Face Verify to register a face, match a live capture against an enrolled profile, and review the live liveness score and match details.
 
 <p>
-  <a href="https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing"><img src="https://img.shields.io/static/v1?label=&amp;message=Download%20SDK&amp;color=22564B&amp;logo=apple&amp;style=for-the-badge&amp;logoColor=white&amp;labelColor=22564B" alt="Download the Truverion SDK"></a>
-  &nbsp;&nbsp;
-  <a href="https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application"><img src="https://img.shields.io/static/v1?label=&amp;message=GitBook%20sample%20guide&amp;color=22564B&amp;logo=gitbook&amp;style=for-the-badge&amp;logoColor=white&amp;labelColor=22564B" alt="GitBook sample guide"></a>
+  <a href="https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing"><img src="assets/readme/sdk-download.svg" width="156" height="38" alt="Download SDK"></a>
+  &ensp;
+  <a href="https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application"><img src="assets/readme/sample-guide.svg" width="202" height="38" alt="GitBook sample guide"></a>
 </p>
 
 [Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
@@ -81,15 +81,29 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 
 Need a demo package, native SDK files, or a license? Include the sample name and the bundle ID listed in [Requirements](#requirements).
 
-**[Request SDK access](mailto:contact@truverion.tech?subject=SDK%20access%20%E2%80%94%20Face%20Recognition%20and%20Liveness%20for%20iOS)** &ensp;·&ensp; [License options](https://docs.truverion.tech/resources-and-support/license-options)
+<p>
+  <a href="mailto:contact@truverion.tech?subject=SDK%20access%20%E2%80%94%20Face%20Recognition%20and%20Liveness%20for%20iOS"><img src="assets/readme/request-sdk.svg" width="179" height="38" alt="Request SDK access"></a>
+  &ensp;
+  <a href="https://docs.truverion.tech/resources-and-support/license-options">License options →</a>
+</p>
 
 ### Get technical help
 
 For build, activation, or integration issues, share the first step that fails, your OS and device model, and the exact error message. Remove license keys and personal data from any logs.
 
-**[Email technical support](mailto:contact@truverion.tech?subject=Technical%20support%20%E2%80%94%20Face%20Recognition%20and%20Liveness%20for%20iOS)** &ensp;·&ensp; [Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
+<p>
+  <a href="mailto:contact@truverion.tech?subject=Technical%20support%20%E2%80%94%20Face%20Recognition%20and%20Liveness%20for%20iOS"><img src="assets/readme/technical-support.svg" width="207" height="38" alt="Email technical support"></a>
+  &ensp;
+  <a href="https://docs.truverion.tech/resources-and-support/contact-and-support">Support request guide →</a>
+</p>
 
-**Direct channels** &ensp;[contact@truverion.tech](mailto:contact@truverion.tech) &ensp;·&ensp; [WhatsApp +1 (706) 254-1372](https://wa.me/17062541372) &ensp;·&ensp; [Telegram @truverion](https://t.me/truverion)
+#### Direct channels
+
+<p>
+  <img src="assets/contact/email.svg" width="17" height="17" alt=""> <a href="mailto:contact@truverion.tech">contact@truverion.tech</a><br>
+  <img src="assets/contact/whatsapp.svg" width="17" height="17" alt=""> <a href="https://wa.me/17062541372">WhatsApp · +1 (706) 254-1372</a><br>
+  <img src="assets/contact/telegram.svg" width="17" height="17" alt=""> <a href="https://t.me/truverion">Telegram · @truverion</a>
+</p>
 
 <p>
   <a href="https://truverion.tech"><img src="assets/contact/website-circle.svg" width="28" height="28" alt="Truverion website"></a>
