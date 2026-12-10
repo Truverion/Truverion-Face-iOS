@@ -77,28 +77,26 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 
 ## Contact & Support
 
-![Truverion SDK Support — SDK access, licensing, and integration](assets/contact/support-banner.svg)
+### Get SDK access
 
-<p align="center">
-  <a href="mailto:contact@truverion.tech"><img src="assets/contact/email-support.svg" width="182" height="44" alt="Email Support"></a>
-  <br>
-  <a href="mailto:contact@truverion.tech">contact@truverion.tech</a>
-</p>
+Need a demo package, native SDK files, or a license? Include the sample name and the bundle ID listed in [Requirements](#requirements).
 
-<p align="center">
-  <a href="https://wa.me/17062541372"><img src="assets/contact/whatsapp.svg" width="17" height="17" alt=""> WhatsApp +1 (706) 254-1372</a>
-  &ensp;·&ensp;
-  <a href="https://t.me/truverion"><img src="assets/contact/telegram.svg" width="17" height="17" alt=""> Telegram @truverion</a>
-  &ensp;·&ensp;
-  <a href="https://docs.truverion.tech/resources-and-support/contact-and-support">Support request guide</a>
-</p>
+**[Request SDK access](mailto:contact@truverion.tech?subject=SDK%20access%20%E2%80%94%20Face%20Recognition%20and%20Liveness%20for%20iOS)** &ensp;·&ensp; [License options](https://docs.truverion.tech/resources-and-support/license-options)
 
-<p align="center">
-  <a href="https://truverion.tech"><img src="assets/contact/website-circle.svg" width="30" height="30" alt="Truverion website"></a>
+### Get technical help
+
+For build, activation, or integration issues, share the first step that fails, your OS and device model, and the exact error message. Remove license keys and personal data from any logs.
+
+**[Email technical support](mailto:contact@truverion.tech?subject=Technical%20support%20%E2%80%94%20Face%20Recognition%20and%20Liveness%20for%20iOS)** &ensp;·&ensp; [Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
+
+**Direct channels** &ensp;[contact@truverion.tech](mailto:contact@truverion.tech) &ensp;·&ensp; [WhatsApp +1 (706) 254-1372](https://wa.me/17062541372) &ensp;·&ensp; [Telegram @truverion](https://t.me/truverion)
+
+<p>
+  <a href="https://truverion.tech"><img src="assets/contact/website-circle.svg" width="28" height="28" alt="Truverion website"></a>
   &ensp;
-  <a href="https://www.linkedin.com/company/truverion"><img src="assets/contact/linkedin-circle.svg" width="30" height="30" alt="Truverion on LinkedIn"></a>
+  <a href="https://www.linkedin.com/company/truverion"><img src="assets/contact/linkedin-circle.svg" width="28" height="28" alt="Truverion on LinkedIn"></a>
   &ensp;
-  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="assets/contact/facebook-circle.svg" width="30" height="30" alt="Truverion on Facebook"></a>
+  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="assets/contact/facebook-circle.svg" width="28" height="28" alt="Truverion on Facebook"></a>
   &ensp;
-  <a href="https://x.com/Truverion"><img src="assets/contact/x-circle.svg" width="30" height="30" alt="Truverion on X"></a>
+  <a href="https://x.com/Truverion"><img src="assets/contact/x-circle.svg" width="28" height="28" alt="Truverion on X"></a>
 </p>
