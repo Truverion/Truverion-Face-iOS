@@ -11,6 +11,10 @@ Use Face Verify to register a face, match a live capture against an enrolled pro
 
 [Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
 
+## Download the demo
+
+[Truverion-Face-iOS.zip](https://drive.google.com/file/d/1HOPbmWouaMYUXlz8l_hrYO0oIVhLnQJC/view?usp=sharing)
+
 ## Features
 
 - Register faces on the iPhone.
