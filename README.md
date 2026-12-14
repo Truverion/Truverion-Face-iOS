@@ -7,7 +7,7 @@
 
 Use Face Verify to register a face, match a live capture against an enrolled profile, and review the live liveness score and match details.
 
-**[Download SDK](https://drive.google.com/file/d/1vKnr5VEfY76yoHDrbSAmFUheKbCes3oF/view?usp=sharing)** · [GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application)
+[GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application)
 
 [Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
 
@@ -37,7 +37,7 @@ cd Truverion-Face-iOS
 
 ### Install the SDK and run in Xcode
 
-1. Download the SDK. Place `facesdk.framework` beside `TruverionFace.xcodeproj`.
+1. Place `facesdk.framework` beside `TruverionFace.xcodeproj`.
 2. Create `license.txt` beside the Xcode project and add a license issued for `tech.truverion.face.ios`.
 3. Open `TruverionFace.xcodeproj`. In the **FaceDemo** app target, choose your development team under **Signing & Capabilities** and enable automatic signing.
 4. Select your connected iPhone, run with **⌘R**, and allow camera access when prompted.
