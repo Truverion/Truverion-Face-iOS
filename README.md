@@ -76,11 +76,11 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 
 Contact us for SDK access, licensing, or help integrating this demo.
 
-<h3>
+<p>
   <img src="https://api.iconify.design/material-symbols/mail-rounded.svg?color=%23526473" width="22" height="22" alt="Email"> : <a href="mailto:contact@truverion.tech">contact@truverion.tech</a><br>
   <img src="https://api.iconify.design/logos/whatsapp-icon.svg" width="22" height="22" alt="WhatsApp"> : <a href="https://wa.me/17062541372">+1 (706) 254-1372</a><br>
   <img src="https://api.iconify.design/logos/telegram.svg" width="22" height="22" alt="Telegram"> : <a href="https://t.me/truverion">@truverion</a>
-</h3>
+</p>
 
 [Demo documentation](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application) · [Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
 
