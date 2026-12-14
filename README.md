@@ -7,13 +7,13 @@
 
 Use Face Verify to register a face, match a live capture against an enrolled profile, and review the live liveness score and match details.
 
-[GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application)
-
-[Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
-
 ## Download the demo
 
-[Truverion-Face-iOS.zip](https://drive.google.com/file/d/1HOPbmWouaMYUXlz8l_hrYO0oIVhLnQJC/view?usp=sharing)
+**[Truverion-Face-iOS.zip](https://drive.google.com/file/d/1HOPbmWouaMYUXlz8l_hrYO0oIVhLnQJC/view?usp=sharing)**
+
+Extract the ZIP and follow the setup steps below for iOS.
+
+[Platform guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application) · [Requirements](#requirements) · [Setup](#setup) · [Walkthrough](#walkthrough) · [Support](#contact--support)
 
 ## Features
 
@@ -32,12 +32,9 @@ Use Face Verify to register a face, match a live capture against an enrolled pro
 
 ## Setup
 
-### Get the source
+### Open the project
 
-```bash
-git clone https://github.com/Truverion/Truverion-Face-iOS.git
-cd Truverion-Face-iOS
-```
+Use the extracted demo folder for the setup steps below.
 
 ### Install the SDK and run in Xcode
 
