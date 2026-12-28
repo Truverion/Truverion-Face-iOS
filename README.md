@@ -3,9 +3,13 @@
   <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
 </picture>
 
-# Face Recognition and Liveness for iOS
+# Face Recognition and Face Liveness Detection SDK for iOS
 
-Use Face Verify to register a face, match a live capture against an enrolled profile, and review the live liveness score and match details.
+Truverion Face Recognition SDK for iOS provides on-device facial recognition, face matching and passive face liveness detection for mobile identity verification and biometric authentication.
+
+Register faces using the iPhone camera or photo library, compare live facial captures against enrolled profiles and evaluate facial anti-spoofing results with offline processing.
+
+[Face Recognition SDK](https://truverion.tech/face-recognition-sdk/) · [Face Liveness Detection SDK](https://truverion.tech/face-liveness-detection-sdk/) · [Online Demo](https://truverion.tech/face-verification-lab/) · [Developer Documentation](https://docs.truverion.tech/)
 
 ## Download the demo
 
@@ -18,9 +22,17 @@ Demo downloads are available by request.
 
 ## Features
 
-- Register faces on the iPhone.
-- Review live liveness scores and face matches.
-- Manage registered profiles on the device.
+- On-device face recognition for iOS
+- Face registration using camera or photo library
+- Real-time facial matching
+- Passive face liveness detection
+- Face anti-spoofing
+- Facial similarity and liveness scoring
+- Configurable matching and liveness thresholds
+- Registered face profile management
+- Offline biometric processing
+- Swift and Xcode integration
+- Bundle ID-based license activation
 
 ## Requirements
 
@@ -72,6 +84,18 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 - [Read the GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application) for the platform walkthrough.
 - [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
 - Explore the companion demo in [Face for Android](https://github.com/Truverion/Truverion-Face-Android-Demo).
+
+## Licensing and Evaluation
+
+The Truverion Face Recognition and Face Liveness Detection SDKs for iOS are available for evaluation and commercial deployment.
+
+- Perpetual commercial licensing
+- One-time payment
+- Unlimited verification within licensed deployments
+- No per-verification fees
+- Bundle ID-based licensing
+
+[View Pricing and Licensing](https://truverion.tech/pricing/) · [Request SDK Access](https://truverion.tech/contact-us/)
 
 ## Contact & Support
 
