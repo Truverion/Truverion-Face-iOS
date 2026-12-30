@@ -3,13 +3,13 @@
   <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
 </picture>
 
-# Face Recognition and Face Liveness Detection SDK for iOS
+# Face Recognition and Liveness Detection SDK for iOS
 
-Truverion Face Recognition SDK for iOS provides on-device facial recognition, face matching and passive face liveness detection for mobile identity verification and biometric authentication.
+Build an offline face matching flow in Swift with Truverion’s iOS SDKs. Register a face from the iPhone camera or photo library and compare a live capture with saved profiles on the device.
 
-Register faces using the iPhone camera or photo library, compare live facial captures against enrolled profiles and evaluate facial anti-spoofing results with offline processing.
+Open **Match details** to review a result. Use **Liveness + Recognition** to evaluate passive face anti-spoofing during a match.
 
-[Face Recognition SDK](https://truverion.tech/face-recognition-sdk/) · [Face Liveness Detection SDK](https://truverion.tech/face-liveness-detection-sdk/) · [Online Demo](https://truverion.tech/face-verification-lab/) · [Developer Documentation](https://docs.truverion.tech/)
+[Face Recognition SDK](https://truverion.tech/face-recognition-sdk/) · [Face Liveness Detection SDK](https://truverion.tech/face-liveness-detection-sdk/) · [Face Verification Lab](https://truverion.tech/face-verification-lab/) · [iOS Face Recognition API](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/api-reference) · [iOS Liveness API](https://docs.truverion.tech/face-biometrics/face-liveness-detection-sdk/mobile/ios/api-reference)
 
 ## Download the demo
 
