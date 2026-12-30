@@ -84,6 +84,7 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 - [Read the GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/ios/sample-application) for the platform walkthrough.
 - [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
 - Explore the companion demo in [Face for Android](https://github.com/Truverion/Truverion-Face-Android-Demo).
+- Explore [face comparison](https://github.com/Truverion/Truverion-Face-Recognition-Demo) and [face liveness detection](https://github.com/Truverion/Truverion-Face-Liveness-Detection-Demo) on Linux.
 
 ## Licensing and Evaluation
 
